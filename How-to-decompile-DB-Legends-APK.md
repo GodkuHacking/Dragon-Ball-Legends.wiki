@@ -1,4 +1,6 @@
 <div align='center'>
+<h1>How to decompile DB Legends APK</h1>
+
 suggested decompile tools:
 
 [`APKToolGUI`](https://github.com/AndnixSH/APKToolGUI)
